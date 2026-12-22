@@ -1,4 +1,4 @@
-# SBC1103 Starter — Australia & New Zealand / Aotearoa
+# SBC1103-PSD Starter — Australia & New Zealand / Aotearoa
 
 ![SBC1103 wordmark](assets/logo-wordmark-on-white.png)
 
@@ -95,7 +95,7 @@ This guide is in English, using Australian and New Zealand spelling conventions 
 - Website: https://www.sbc1103.org
 - Privacy policy: https://www.sbc1103.org/privacy-policy
 
-The SBC1103 network is built by its participants. It may grow slowly and healthily, through everyone's patience and contributions, as we build and maintain a welcoming, helpful community together.
+
 
 > **Review notice:** This guide is design research, not legal advice. Australian and New Zealand lawyer review, native en-AU/en-NZ review, Indigenous guidance, and Māori review for any te reo beyond acknowledgement are launch gates and are still open. Connector availability varies by market and account — check your own Settings.
 
