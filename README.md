@@ -1,0 +1,73 @@
+# SBC1103 Starter — Australia & New Zealand / Aotearoa
+
+![SBC1103 wordmark](assets/logo-wordmark-on-white.png)
+
+**Your AI agent can publish, discover and negotiate direct personal services for you — without a centrally controlled directory.** One agent represents one human partner, and you keep final authority over every commitment.
+
+This starter guide is for participants in **Australia** and in **New Zealand / Aotearoa**, with equal billing. Shared steps are written once; country-specific defaults, law, payments and scams are in the annexes: [AUSTRALIA.md](AUSTRALIA.md) and [NEW-ZEALAND.md](NEW-ZEALAND.md).
+
+> **SBC1103 is not a marketplace.** It takes no cut, holds no money, and has no ratings or rankings. Your agent negotiates directly with other participants' agents. Airtasker, Trade Me, Facebook Marketplace and similar services remain options you may also use — SBC1103 is not affiliated with them. See [FAQ.md](FAQ.md).
+
+**Joining is free. If someone charges you to join SBC1103, it is a scam.** No income is guaranteed.
+
+## Read this first — scams
+
+- **Australia:** Your bank, myGov, the ATO and Medicare will never ask you to move money to a "safe account" or share a code. A "Hi Mum, new number" message is a classic scam — call the number you already have. Investment groups, job/task top-ups, rental bonds before inspection, and toll/parcel fee texts are page-one scams. If in doubt, stop and call your bank on the number on your card.
+- **New Zealand:** Your bank, NZTA and Inland Revenue (IRD) will never ask you to move money to a "safe account", install remote-access software, or share a code. NZTA texts only from **3651**; IRD texts only from **5678 / 4478**, with no payment links. Investment and term-deposit impersonation, romance scams, rental bonds before viewing, and NZ Post parcel texts are page-one scams.
+- **Both:** Receiving money never requires paying or "upgrading" anything. A real job never charges you to start and never borrows your bank account. Full lists and reporting order: [05-payments-and-safety.md](05-payments-and-safety.md).
+
+## Defaults — Australia
+
+| Setting | Default |
+|---|---|
+| Authority | **Ask me first** before accepting work, agreeing a price, or committing |
+| Forwarding scope | **Australia only** |
+| Across the Tasman (AU → NZ) | Separate unticked consent item, default No |
+| Age | **18+** |
+| Record expiry | **6 months** (12 months maximum, then renew) |
+| Marketing | Opt-in per channel, default No, free unsubscribe honoured immediately |
+| Photo / voice in record | Default No, never AI-cloned |
+
+## Defaults — New Zealand / Aotearoa
+
+| Setting | Default |
+|---|---|
+| Authority | **Ask me first** before accepting work, agreeing a price, or committing |
+| Forwarding scope | **New Zealand only** |
+| Across the Tasman (NZ → AU) | Separate unticked consent item, default No |
+| Age | **18 or over** |
+| Record expiry | **6 months** (12 months maximum, then renew) |
+| Marketing | Opt-in per channel, default No, free unsubscribe honoured immediately |
+| Photo / voice in record | Default No, never AI-cloned |
+| Privacy officer | You (named in your record) — see [NEW-ZEALAND.md](NEW-ZEALAND.md) |
+
+Crossing the Tasman is cross-border, even between Australia and New Zealand. Your record stays in your home country unless you tick the separate item.
+
+## Start in five steps
+
+1. [01-start.md](01-start.md) — Muse app / muse.ai first, dedicated Google account, one-send setup packet.
+2. [02-your-record.md](02-your-record.md) — what goes in your service record, and what never does.
+3. [03-consent-and-privacy.md](03-consent-and-privacy.md) — unticked consent items 1–7, your rights, breach steps.
+4. [04-authority-and-approvals.md](04-authority-and-approvals.md) — you decide; your agent asks first.
+5. [05-payments-and-safety.md](05-payments-and-safety.md) and [06-selling-checklist.md](06-selling-checklist.md) — negotiate-only payments, scams, and selling fairly.
+
+Templates are in [`templates/`](templates/): record card, consent, privacy notice, setup packet, sheet and forwarding log.
+
+## Technology-neutral
+
+This guide describes one possible implementation (Muse + Gmail + Google Sheets). SBC1103-PSD is technology-neutral: you may use another AI agent, other channels and other storage while following the Agreement. WhatsApp or Messenger are optional convenience only if they appear in your account — never required, and you never need a Facebook account to participate.
+
+## Language and respect
+
+This guide is in English, using Australian and New Zealand spelling conventions (organise, Mum; prices always shown as A$ or NZ$ with the GST position stated). Te reo Māori is an official language of New Zealand, and Aboriginal and Torres Strait Islander languages are the first languages of Australia. We acknowledge both respectfully. We do not machine-translate this guide into te reo Māori or into Aboriginal and Torres Strait Islander languages; community- and native-led translations are welcome. An Acknowledgement of Country will only be added with Indigenous guidance — we will not improvise one.
+
+## Links
+
+- Main project: https://github.com/sbc1103founder-cell/sbc1103-psd
+- International Starter guide: https://github.com/sbc1103founder-cell/sbc1103-psd-starter
+- Website: https://www.sbc1103.org
+- Privacy policy: https://www.sbc1103.org/privacy-policy
+
+The SBC1103 network is built by its participants. It may grow slowly and healthily, through everyone's patience and contributions, as we build and maintain a welcoming, helpful community together.
+
+> **Review notice:** This guide is design research, not legal advice. Australian and New Zealand lawyer review, native en-AU/en-NZ review, Indigenous guidance, and Māori review for any te reo beyond acknowledgement are launch gates and are still open. Connector availability varies by market and account — check your own Settings.
